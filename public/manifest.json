@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT Plus Subscription Helper",
+  "version": "8.0",
+  "description": "Trợ lý giúp đăng ký ChatGPT Plus với tùy chọn quốc gia và tiền tệ.",
+  "author": "Minh Thành",
+  "homepage_url": "https://www.facebook.com/Mr.MinhxThanh",
+  "action": {
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    },
+    "default_title": "Open ChatGPT"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*", "https://chat.openai.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

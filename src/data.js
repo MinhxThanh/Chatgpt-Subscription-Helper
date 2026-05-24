@@ -1,0 +1,70 @@
+export const COUNTRIES = [
+  { code: "US", name: "Mỹ", flag: "🇺🇸", currency: "USD", currencyName: "Đô la Mỹ" },
+  { code: "CA", name: "Canada", flag: "🇨🇦", currency: "CAD", currencyName: "Đô la Canada" },
+  { code: "MX", name: "Mexico", flag: "🇲🇽", currency: "MXN", currencyName: "Peso" },
+  { code: "BR", name: "Brazil", flag: "🇧🇷", currency: "BRL", currencyName: "Real" },
+  { code: "AR", name: "Argentina", flag: "🇦🇷", currency: "ARS", currencyName: "Peso" },
+  { code: "CL", name: "Chile", flag: "🇨🇱", currency: "CLP", currencyName: "Peso" },
+  { code: "CO", name: "Colombia", flag: "🇨🇴", currency: "COP", currencyName: "Peso" },
+  { code: "PE", name: "Peru", flag: "🇵🇪", currency: "PEN", currencyName: "Sol" },
+  { code: "GB", name: "Vương quốc Anh", flag: "🇬🇧", currency: "GBP", currencyName: "Bảng Anh" },
+  { code: "DE", name: "Đức", flag: "🇩🇪", currency: "EUR", currencyName: "Euro" },
+  { code: "FR", name: "Pháp", flag: "🇫🇷", currency: "EUR", currencyName: "Euro" },
+  { code: "IT", name: "Ý", flag: "🇮🇹", currency: "EUR", currencyName: "Euro" },
+  { code: "ES", name: "Tây Ban Nha", flag: "🇪🇸", currency: "EUR", currencyName: "Euro" },
+  { code: "NL", name: "Hà Lan", flag: "🇳🇱", currency: "EUR", currencyName: "Euro" },
+  { code: "CH", name: "Thụy Sĩ", flag: "🇨🇭", currency: "CHF", currencyName: "Franc Thụy Sĩ" },
+  { code: "SE", name: "Thụy Điển", flag: "🇸🇪", currency: "SEK", currencyName: "Krona" },
+  { code: "NO", name: "Na Uy", flag: "🇳🇴", currency: "NOK", currencyName: "Krona" },
+  { code: "DK", name: "Đan Mạch", flag: "🇩🇰", currency: "DKK", currencyName: "Krona" },
+  { code: "PL", name: "Ba Lan", flag: "🇵🇱", currency: "PLN", currencyName: "Zloty" },
+  { code: "TR", name: "Thổ Nhĩ Kỳ", flag: "🇹🇷", currency: "TRY", currencyName: "Lira" },
+  { code: "JP", name: "Nhật Bản", flag: "🇯🇵", currency: "JPY", currencyName: "Yên" },
+  { code: "KR", name: "Hàn Quốc", flag: "🇰🇷", currency: "KRW", currencyName: "Won" },
+  { code: "SG", name: "Singapore", flag: "🇸🇬", currency: "SGD", currencyName: "Đô la Singapore" },
+  { code: "MY", name: "Malaysia", flag: "🇲🇾", currency: "MYR", currencyName: "Ringgit" },
+  { code: "ID", name: "Indonesia", flag: "🇮🇩", currency: "IDR", currencyName: "Rupiah" },
+  { code: "PH", name: "Philippines", flag: "🇵🇭", currency: "PHP", currencyName: "Peso" },
+  { code: "TH", name: "Thái Lan", flag: "🇹🇭", currency: "THB", currencyName: "Baht" },
+  { code: "VN", name: "Việt Nam", flag: "🇻🇳", currency: "VND", currencyName: "Đồng" },
+  { code: "IN", name: "Ấn Độ", flag: "🇮🇳", currency: "INR", currencyName: "Rupee" },
+  { code: "PK", name: "Pakistan", flag: "🇵🇰", currency: "PKR", currencyName: "Rupee" },
+  { code: "BD", name: "Bangladesh", flag: "🇧🇩", currency: "BDT", currencyName: "Taka" },
+  { code: "AE", name: "UAE", flag: "🇦🇪", currency: "AED", currencyName: "Dirham" },
+  { code: "SA", name: "Ả Rập Xê Út", flag: "🇸🇦", currency: "SAR", currencyName: "Riyal" },
+  { code: "IL", name: "Israel", flag: "🇮🇱", currency: "ILS", currencyName: "Shekel" },
+  { code: "AU", name: "Úc", flag: "🇦🇺", currency: "AUD", currencyName: "Đô la Úc" },
+  { code: "NZ", name: "New Zealand", flag: "🇳🇿", currency: "NZD", currencyName: "Đô la New Zealand" },
+  { code: "ZA", name: "Nam Phi", flag: "🇿🇦", currency: "ZAR", currencyName: "Rand" },
+  { code: "NG", name: "Nigeria", flag: "🇳🇬", currency: "NGN", currencyName: "Naira" },
+  { code: "EG", name: "Ai Cập", flag: "🇪🇬", currency: "EGP", currencyName: "Bảng" },
+];
+
+export const SUPPORTED_CURRENCIES = [
+  { code: "USD", name: "Đô la Mỹ (USD)" }, { code: "EUR", name: "Euro (EUR)" },
+  { code: "GBP", name: "Bảng Anh (GBP)" }, { code: "CAD", name: "Đô la Canada (CAD)" },
+  { code: "AUD", name: "Đô la Úc (AUD)" }, { code: "JPY", name: "Yên Nhật (JPY)" },
+  { code: "SGD", name: "Đô la Singapore (SGD)" }, { code: "INR", name: "Rupee Ấn Độ (INR)" },
+  { code: "BRL", name: "Real Brazil (BRL)" }, { code: "MXN", name: "Peso Mexico (MXN)" },
+  { code: "CHF", name: "Franc Thụy Sĩ (CHF)" }, { code: "SEK", name: "Krona Thụy Điển (SEK)" },
+  { code: "NOK", name: "Krona Na Uy (NOK)" }, { code: "DKK", name: "Krona Đan Mạch (DKK)" },
+  { code: "PLN", name: "Zloty Ba Lan (PLN)" }, { code: "NZD", name: "Đô la New Zealand (NZD)" },
+  { code: "MYR", name: "Ringgit Malaysia (MYR)" }, { code: "IDR", name: "Rupiah Indonesia (IDR)" },
+  { code: "PHP", name: "Peso Philippines (PHP)" }, { code: "THB", name: "Baht Thái (THB)" },
+  { code: "VND", name: "Đồng Việt Nam (VND)" }, { code: "KRW", name: "Won Hàn Quốc (KRW)" },
+  { code: "AED", name: "Dirham UAE (AED)" }, { code: "SAR", name: "Riyal Ả Rập Xê Út (SAR)" },
+  { code: "ILS", name: "Shekel Israel (ILS)" }, { code: "ZAR", name: "Rand Nam Phi (ZAR)" },
+  { code: "TRY", name: "Lira Thổ Nhĩ Kỳ (TRY)" }, { code: "ARS", name: "Peso Argentina (ARS)" },
+  { code: "CLP", name: "Peso Chile (CLP)" }, { code: "COP", name: "Peso Colombia (COP)" },
+  { code: "PEN", name: "Sol Peru (PEN)" }, { code: "PKR", name: "Rupee Pakistan (PKR)" },
+  { code: "BDT", name: "Taka Bangladesh (BDT)" }, { code: "NGN", name: "Naira Nigeria (NGN)" },
+  { code: "EGP", name: "Bảng Ai Cập (EGP)" },
+];
+
+export function getCountryDefaultCurrency(code) {
+  return COUNTRIES.find(c => c.code === code)?.currency || "USD";
+}
+
+export function isCurrencyMatchCountry(countryCode, currencyCode) {
+  return getCountryDefaultCurrency(countryCode) === currencyCode;
+}
