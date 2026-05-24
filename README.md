@@ -1,3 +1,6 @@
+
+
+
 # ChatGPT Plus Subscription Helper
 
 Tiện ích mở rộng dành cho Google Chrome, giúp hiển thị một bảng công cụ nổi trên `chatgpt.com` và `chat.openai.com` để tạo link thanh toán ChatGPT Plus theo quốc gia, tiền tệ và mã khuyến mãi.
@@ -12,7 +15,7 @@ Tiện ích mở rộng dành cho Google Chrome, giúp hiển thị một bảng
 
 | Ủng hộ tác giả | Video demo |
 | --- | --- |
-| <img src="public/TCB-QR.jpg" alt="TCB QR Donate" width="220" /><br><br><div align="center"><a href="https://www.buymeacoffee.com/mr.thanh" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a></div> | <video src="public/chatgpt-free-trial-extension.mp4" controls width="420"></video> |
+| <img src="public/TCB-QR.jpg" alt="TCB QR Donate" width="220" /><br><br><div align="center"><a href="https://www.buymeacoffee.com/mr.thanh" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a></div> | <video src="https://github.com/user-attachments/assets/8a05cc3e-892f-4705-8840-651f7d167339" controls width="420"></video> |
 
 
 ## Yêu Cầu
